@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Invitación Cumpleaños de Jan</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="top">
+        <div class="titleWrap">
+          <h1 class="title">Invitación Cumpleaños de Jan</h1>
+          <p class="subtitle">¡Ordena las piezas para ver la invitación!</p>
+        </div>
+      </header>
+
+      <section class="stage" aria-label="Puzzle de invitación">
+        <div class="counter" aria-live="polite">
+          <div class="counterIcon" aria-hidden="true">↻</div>
+          <div class="counterValue" id="movesValue">0</div>
+          <div class="counterLabel">Movimientos</div>
+        </div>
+
+        <div class="boardWrap">
+          <div id="board" class="board" role="grid" aria-label="Tablero del puzzle">
+            <div class="slot" role="gridcell" aria-label="Pieza 1" data-slot="0"></div>
+            <div class="slot" role="gridcell" aria-label="Pieza 2" data-slot="1"></div>
+            <div class="slot" role="gridcell" aria-label="Pieza 3" data-slot="2"></div>
+            <div class="slot" role="gridcell" aria-label="Pieza 4" data-slot="3"></div>
+            <div class="slot" role="gridcell" aria-label="Pieza 5" data-slot="4"></div>
+            <div class="slot" role="gridcell" aria-label="Pieza 6" data-slot="5"></div>
+          </div>
+        </div>
+
+        <p class="helper helperBig">
+          Arrastra cada pieza y suéltala en su lugar.
+        </p>
+
+        <div class="actionsCentered">
+          <button id="resetBtn" class="btn btnBig" type="button">Reiniciar</button>
+        </div>
+      </section>
+    </main>
+
+    <div id="winModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="winTitle" hidden>
+      <div class="modalCard">
+        <h2 id="winTitle" class="modalTitle">¡Te invito a mi cumpleaños!</h2>
+        <div id="winText" class="modalText"></div>
+        <div class="modalActions">
+          <button id="playAgainBtn" class="btn" type="button">Mezclar y jugar otra vez</button>
+          <button id="closeModalBtn" class="btn btnSecondary" type="button">Cerrar</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="./game.js"></script>
+  </body>
+</html>
